@@ -3703,6 +3703,29 @@ entries:
     version: 0.1.0-dev
   wallarm-ingress:
   - apiVersion: v2
+    appVersion: 7.1.11
+    created: "2026-11-30T14:33:25.297785312Z"
+    description: Ingress controller for Kubernetes using NGINX as a reverse proxy
+      and load balancer with Wallarm module (new)
+    digest: 4d2a9a2b4a6f5c19dfecee4bedfd110e1ed290c7b3623b94134a11f380da20ad
+    home: https://www.wallarm.com
+    icon: https://static.wallarm.com/wallarm-logo.svg
+    keywords:
+    - ingress
+    - nginx
+    - wallarm
+    kubeVersion: '>= 1.25.0-0'
+    maintainers:
+    - email: support@wallarm.com
+      name: Wallarm Support Team
+    name: wallarm-ingress
+    sources:
+    - https://github.com/wallarm/ingress-nextgen
+    type: application
+    urls:
+    - https://charts.wallarm.com/wallarm-ingress/wallarm-ingress-7.1.11.tgz
+    version: 7.1.11
+  - apiVersion: v2
     appVersion: 7.1.10
     created: "2026-11-24T12:31:54.158967187Z"
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
@@ -13687,4 +13710,4 @@ entries:
     urls:
     - https://charts.wallarm.com/wallarm-sidecar/wallarm-sidecar-1.0.1.tgz
     version: 1.0.1
-generated: "2026-11-25T15:29:12.767134762Z"
+generated: "2026-11-30T14:33:25.288586646Z"
