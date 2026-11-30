@@ -10405,6 +10405,38 @@ entries:
   - annotations:
       artifacthub.io/images: |
         - name: sidecar
+          image: wallarm/sidecar:6.13.9
+        - name: sidecar-controller
+          image: wallarm/sidecar-controller:1.9.0
+        - name: node-helpers
+          image: wallarm/node-helpers:6.13.9
+    apiVersion: v2
+    appVersion: 6.13.9
+    created: "2026-11-30T15:52:33.421753989Z"
+    description: Sidecar controller for Kubernetes. Injects sidecar proxy based on
+      NGINX with Wallarm module and helper services.
+    digest: 1dfba544f203d735719636479f06fa37b067fbba0ec9d9d44dd625412263cc44
+    home: https://github.com/wallarm/sidecar
+    icon: https://static.wallarm.com/wallarm-logo.svg
+    keywords:
+    - sidecar
+    - nginx
+    - firewall
+    - wallarm
+    kubeVersion: '>=1.19.16-0'
+    maintainers:
+    - email: support@wallarm.com
+      name: Wallarm Support Team
+    name: wallarm-sidecar
+    sources:
+    - https://github.com/wallarm/sidecar
+    type: application
+    urls:
+    - https://charts.wallarm.com/wallarm-sidecar/wallarm-sidecar-6.13.9.tgz
+    version: 6.13.9
+  - annotations:
+      artifacthub.io/images: |
+        - name: sidecar
           image: wallarm/sidecar:6.13.8
         - name: sidecar-controller
           image: wallarm/sidecar-controller:1.9.0
@@ -13710,4 +13742,4 @@ entries:
     urls:
     - https://charts.wallarm.com/wallarm-sidecar/wallarm-sidecar-1.0.1.tgz
     version: 1.0.1
-generated: "2026-11-30T14:33:25.288586646Z"
+generated: "2026-11-30T15:52:33.417416318Z"
