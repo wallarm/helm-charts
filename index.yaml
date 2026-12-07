@@ -3,10 +3,10 @@ entries:
   aih-scanner:
   - apiVersion: v2
     appVersion: 3.15.1
-    created: "2026-12-07T22:47:10.583005317Z"
+    created: "2026-12-07T23:25:45.990764457Z"
     description: Wallarm AI Hypervisor scanner — AI workload inspection with shadow
       detection
-    digest: cebdeee316abfdbd190f7a4c4b15c21906ee91b9b44850888e683faf96050254
+    digest: 8b9908d990582e261e689d39929506c779ee46ff080d523c188e8e9827151ad6
     home: https://docs.wallarm.com/ai-hypervisor/deploy/
     keywords:
     - security
@@ -13864,4 +13864,4 @@ entries:
     urls:
     - https://charts.wallarm.com/wallarm-sidecar/wallarm-sidecar-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-07T22:47:10.579838599Z"
+generated: "2026-12-07T23:25:45.986283246Z"
