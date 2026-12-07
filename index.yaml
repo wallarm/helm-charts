@@ -9655,6 +9655,15 @@ entries:
     version: 4.6.6
   wallarm-node-native:
   - apiVersion: v2
+    appVersion: 0.25.14
+    created: "2026-12-07T17:03:32.857887117Z"
+    description: Helm chart for Wallarm Native Node
+    digest: 745cfdaa0507f6db6bc2d381f9e767051a62fb6636bc645a1b1dacc2a4bfcdb7
+    name: wallarm-node-native
+    urls:
+    - https://charts.wallarm.com/wallarm-node-native/wallarm-node-native-0.25.14.tgz
+    version: 0.25.14
+  - apiVersion: v2
     appVersion: 0.25.13
     created: "2026-11-24T05:34:32.27435544Z"
     description: Helm chart for Wallarm Native Node
@@ -13834,4 +13843,4 @@ entries:
     urls:
     - https://charts.wallarm.com/wallarm-sidecar/wallarm-sidecar-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-07T13:28:18.759262307Z"
+generated: "2026-12-07T17:03:32.852354645Z"
