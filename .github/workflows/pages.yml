@@ -35,15 +35,33 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  # Upload and deploy are separate jobs (2026-12-08): GitHub's artifact listing started lagging behind uploads
+  # (actions/deploy-pages#451, #458), so deploy-pages looking the artifact up 0.3 s after the upload in the same job
+  # found none ("Found 0 artifact(s)") on 9 of the 25 runs from 2026-11-24 to 12-07, and a chart stayed off
+  # charts.wallarm.com until a later run succeeded. The job boundary gives the listing seconds to catch up, "Re-run
+  # failed jobs" re-runs only the deploy (one upload, never "Multiple artifacts"), and one more deploy attempt after
+  # 60 s covers the longer lags upstream reports. deploy-pages cancels its own deployment when it fails, so the second
+  # attempt starts clean.
+  upload:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
+  deploy:
+    needs: upload
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
