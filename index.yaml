@@ -2,6 +2,27 @@ apiVersion: v1
 entries:
   aih-scanner:
   - apiVersion: v2
+    appVersion: 3.17.0
+    created: "2026-12-17T11:03:19.423019544Z"
+    description: Wallarm AI Hypervisor scanner — AI workload inspection with shadow
+      detection
+    digest: 4bcbd693abe3b4758f454fc21880a17accce4d29effa45bfbe77f7addb2b8073
+    home: https://docs.wallarm.com/ai-hypervisor/deploy/
+    keywords:
+    - security
+    - scanner
+    - ai-hypervisor
+    - wallarm
+    maintainers:
+    - name: Wallarm AI Hypervisor Team
+    name: aih-scanner
+    sources:
+    - https://gitlab.com/wallarm/hypervisor/higgs-scanner
+    type: application
+    urls:
+    - https://raw.githubusercontent.com/wallarm/helm-charts/main/aih-scanner/aih-scanner-3.17.0.tgz
+    version: 3.17.0
+  - apiVersion: v2
     appVersion: 3.16.0
     created: "2026-12-08T14:06:18.459808534Z"
     description: Wallarm AI Hypervisor scanner — AI workload inspection with shadow
@@ -14049,4 +14070,4 @@ entries:
     urls:
     - https://charts.wallarm.com/wallarm-sidecar/wallarm-sidecar-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-16T08:33:27.120213355Z"
+generated: "2026-12-17T11:03:19.418133346Z"
