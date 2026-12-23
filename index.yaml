@@ -14182,4 +14182,23 @@ entries:
     urls:
     - https://charts.wallarm.com/wallarm-sidecar/wallarm-sidecar-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-23T10:05:02.825206851Z"
+  wallarm-traefik-connector:
+  - apiVersion: v2
+    appVersion: 0.3.0
+    created: "2026-12-23T13:21:43.839655421Z"
+    description: Wallarm connector middleware plugin for Traefik. Routes ingress traffic
+      through a Wallarm Native Node (connector-server mode) for real-time attack detection
+      and blocking, inline (block) or out-of-band (oob).
+    digest: daa5b72025f2ce34d0b2a5e48632e9e0efeb99b22136d096210e59f5560006da
+    home: https://gl.wallarm.com/wallarm-node/connectors/traefik
+    keywords:
+    - wallarm
+    - traefik
+    - waf
+    - api-security
+    name: wallarm-traefik-connector
+    type: application
+    urls:
+    - https://charts.wallarm.com/wallarm-traefik-connector/wallarm-traefik-connector-0.3.0.tgz
+    version: 0.3.0
+generated: "2026-12-23T13:21:43.837870221Z"
